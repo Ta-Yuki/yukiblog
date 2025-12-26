@@ -1,6 +1,6 @@
 title: "我的第一篇文章"
 date: 2025-01-01T10:00:00+08:00
-draft: true
+draft: false
 tags: ["Hugo", "博客"]
 categories: ["教程"]
 ---

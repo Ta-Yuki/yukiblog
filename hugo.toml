@@ -1,4 +1,4 @@
-baseURL = "https://yukiblog.pages.dev/"
+baseURL = "yukiblog.840297153.workers.dev"
 title = "yukiblog"
 theme = "PaperMod"
 languageCode = "zh-cn"
