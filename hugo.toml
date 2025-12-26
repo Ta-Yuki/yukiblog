@@ -1,0 +1,36 @@
+baseURL = "https://yukiblog.pages.dev/"
+title = "yukiblog"
+theme = "PaperMod"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh"
+
+# PaperMod 主题配置
+[pagination]
+  pagerSize = 10
+
+# 启用中文支持
+hasCJKLanguage = true
+
+# 启用标签和分类
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+# 菜单配置
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "文章"
+    url = "/posts"
+    weight = 2
+  [[menu.main]]
+    name = "标签"
+    url = "/tags"
+    weight = 3
+  [[menu.main]]
+    name = "分类"
+    url = "/categories"
+    weight = 4
